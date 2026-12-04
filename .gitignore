@@ -1,0 +1,10 @@
+# Build & IDE outputs
+bin/
+obj/
+.vs/
+*.user
+*.suo
+*.cache
+*.log
+.DS_Store
+Thumbs.db
