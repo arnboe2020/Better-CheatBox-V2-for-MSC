@@ -24,7 +24,6 @@ namespace BetterCheatboxV2
 
         private SettingsKeybind toggleMenuKey;
         private SettingsKeybind toggleTuningKey;
-        private SettingsKeybind quickTpKey;
         private SettingsKeybind toggleNoClipKey;
 
         private SettingsCheckBox godModeSetting;
@@ -97,7 +96,6 @@ namespace BetterCheatboxV2
             Keybind.AddHeader("Better Cheatbox V2 Hotkeys");
             toggleMenuKey = Keybind.Add("bcb2_toggle_menu", "Toggle Better Cheatbox V2 Menu", KeyCode.K);
             toggleTuningKey = Keybind.Add("bcb2_toggle_tuning", "Toggle Read-Only Tuning Monitor", KeyCode.F9);
-            quickTpKey = Keybind.Add("bcb2_quick_tp", "Quick Teleport to Selected Location", KeyCode.F10);
             toggleNoClipKey = Keybind.Add("bcb2_noclip", "Toggle NoClip", KeyCode.None);
 
             Settings.AddHeader("Player & World Cheats");
@@ -174,7 +172,7 @@ namespace BetterCheatboxV2
             BindHandMouseActions();
 
             ApplySettingsFromMscLoader();
-            ModConsole.Print("<color=lime>[Better Cheatbox V2]</color> Loaded correctly in-game! (K: Menu | F9: Tuning Readout | F10: Quick TP)");
+            ModConsole.Print("<color=lime>[Better Cheatbox V2]</color> Loaded correctly in-game! (K: Menu | F9: Tuning Readout)");
         }
 
         private bool IsGameplayActive()
@@ -204,11 +202,6 @@ namespace BetterCheatboxV2
             if (toggleTuningKey != null && toggleTuningKey.GetKeybindDown())
             {
                 tuningWindow.IsOpen = !tuningWindow.IsOpen;
-            }
-            if (!timeManager.IsWaiting && quickTpKey != null && quickTpKey.GetKeybindDown())
-            {
-                PredefinedLocation active = teleportManager.GetActiveLocation();
-                if (active != null) teleportManager.TeleportPlayerToLocation(active);
             }
             if (!timeManager.IsWaiting && toggleNoClipKey != null && toggleNoClipKey.GetKeybindDown())
             {
