@@ -1,5 +1,7 @@
 # Better Cheatbox V2
 
+> **Disclaimer:** About 80+% of this mod was made with Google AI Studio.
+
 My own version and spiritual successor to the original **Better Cheatbox** mod by **els122** for *My Summer Car*.
 
 Rebuilt around a black-and-red UI with a few quality-of-life additions: a selective per-vehicle/per-fluid refiller, freezeable daylight/time scaling, crash-safe fast-forward waiting, and a read-only **F9 Live Tuning Monitor** you can leave open while working on the Satsuma.
